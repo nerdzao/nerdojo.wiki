@@ -1,5 +1,3 @@
-# Regras
-
 Welcome Stranger, ao nosso pergaminho de regras. 
 Aqui você poderá acompanhar as formas que as pontuações serão distribuídas, e assim validá-las.
 
