@@ -1,5 +1,3 @@
-
-***
 Conheça o Nerdzão
 * [Meetup](https://www.meetup.com/pt-BR/Nerdzao/)
 * [Página Facebook](https://www.facebook.com/nerdzao/)
