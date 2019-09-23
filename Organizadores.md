@@ -14,4 +14,3 @@ Desafios fazem de mim o que sou, aprendendo a me adaptar as circunstâncias, lid
 * [LinkedIn](https://www.linkedin.com/in/rafagomides/)
 * [Telegram](https://t.me/MrGomides)
 * [Instagram](https://www.instagram.com/mrgomides/)
-* [Site](https://rafaelgomides.eti.br)
