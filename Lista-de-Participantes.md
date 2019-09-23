@@ -1,1 +1,1 @@
-Lista deParticiántes
+Lista de Participantes
