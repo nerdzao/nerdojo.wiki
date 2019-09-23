@@ -11,14 +11,13 @@ Estamos modificando as páginas do wiki, para conseguir deixar todos muito bem i
 ## Agenda
 Nossa agenda está resumida aqui para mostrar as previsões de acontecimento dos próximos eventos.
 
-* 5ª Rodada: 32ª Semana (04/08 ~ 10/08)
-* 6ª Rodada: 34ª Semana (18/08 ~ 24/08)
+* 5ª Rodada: 39ª Semana (23/09 ~ 27/09)
+* 6ª Rodada: ERROR: UNDEFINED
 
 ## Organizadores
 Aqui vem a lista com a galera que faz as coisas acontecerem, temos uma página com detalhes de cada um.
 
 * Carolina Vasconcelos - @carolvasc
 * Leonardo Camargo - @leonardorcamargo
-* Manoel Freitas - @dev-celestino
 * Rafael Gomides - @RafaelGomides
 
